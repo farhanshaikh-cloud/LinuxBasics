@@ -1,50 +1,57 @@
+# Linux Command History
+
 This is the output of the `history` command in Linux. It shows the list of commands you executed in your terminal session, along with their command numbers.
 
-Here’s a quick explanation of some commands from your history:
+## Quick Explanation of Commands
 
-| Command No. | Command                      | Purpose                                     |
-| ----------- | ---------------------------- | ------------------------------------------- |
-| 3           | `sudo apt update -y`         | Updates package lists                       |
-| 4           | `sudo apt list --upgradable` | Shows packages that can be upgraded         |
-| 5           | `sudo apt install nano -y`   | Installs the Nano editor                    |
-| 7           | `python3 --version`          | Checks Python 3 version                     |
-| 10          | `python --version`           | Checks default Python version               |
-| 11          | `tree`                       | Displays directory structure in tree format |
-| 12          | `sudo apt install tree -y`   | Installs the `tree` package                 |
-| 15          | `sudo apt search python`     | Searches available Python packages          |
-| 18          | `mkdir project`              | Creates a directory named `project`         |
-| 19          | `cd project/`                | Moves into the `project` directory          |
-| 22          | `touch a.txt`                | Creates an empty file                       |
-| 23          | `touch b.txt c.txt d.txt`    | Creates multiple files                      |
-| 27          | `cd ..`                      | Moves one directory back                    |
-| 28          | `touch first_program.py`     | Creates a Python file                       |
-| 29          | `nano first_program.py`      | Opens the file in Nano editor               |
-| 30          | `python first_program.py`    | Runs the Python script                      |
-| 31          | `history`                    | Shows command history                       |
+| Command No. | Command | Purpose |
+|-------------|----------|----------|
+| 3 | `sudo apt update -y` | Updates package lists |
+| 4 | `sudo apt list --upgradable` | Shows packages that can be upgraded |
+| 5 | `sudo apt install nano -y` | Installs the Nano editor |
+| 7 | `python3 --version` | Checks Python 3 version |
+| 10 | `python --version` | Checks default Python version |
+| 11 | `tree` | Displays directory structure in tree format |
+| 12 | `sudo apt install tree -y` | Installs the `tree` package |
+| 15 | `sudo apt search python` | Searches available Python packages |
+| 18 | `mkdir project` | Creates a directory named `project` |
+| 19 | `cd project/` | Moves into the `project` directory |
+| 22 | `touch a.txt` | Creates an empty file |
+| 23 | `touch b.txt c.txt d.txt` | Creates multiple files |
+| 27 | `cd ..` | Moves one directory back |
+| 28 | `touch first_program.py` | Creates a Python file |
+| 29 | `nano first_program.py` | Opens the file in Nano editor |
+| 30 | `python first_program.py` | Runs the Python script |
+| 31 | `history` | Shows command history |
 
-A few important notes:
+---
 
-* `clear` only clears the terminal screen, not the history.
-* Command number `13`:
+## Important Notes
 
-  ```bash
-  sudo apt install python search
-  ```
+- `clear` only clears the terminal screen, not the history.
+- Command number `13`:
 
-  is incorrect syntax.
-  Correct commands would be:
+```bash
+sudo apt install python search
+```
 
-  ```bash
-  sudo apt search python
-  ```
+is incorrect syntax.
 
-  or
+Correct commands would be:
 
-  ```bash
-  sudo apt install python3
-  ```
+```bash
+sudo apt search python
+```
 
-Useful history commands:
+or
+
+```bash
+sudo apt install python3
+```
+
+---
+
+## Useful History Commands
 
 ```bash
 history            # Show history
@@ -54,7 +61,11 @@ clear              # Clear terminal screen
 history -c         # Clear history
 ```
 
-To save history permanently, Linux stores it in:
+---
+
+## History File Location
+
+Linux stores command history in:
 
 ```bash
 ~/.bash_history
